@@ -1,5 +1,3 @@
-For more information, see the HPCC manual [here.](http://hpcc.ucr.edu/manuals_linux-cluster_intro.html)
-
 ## How to login to biocluster 
 
 Open a terminal application. 
