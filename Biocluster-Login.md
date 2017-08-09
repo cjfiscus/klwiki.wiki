@@ -22,7 +22,8 @@ and edit your `.bash_profile` (if on MacOS) or `.bashrc` or `.profile` on Linux.
  
 `nano .bash_profile`  
 
-Add the following to this file and save (Ctrl-O, ENTER, Ctrl-X)
+Add the following to this file and save (Ctrl-O, ENTER, Ctrl-X):  
+
 `## biocluster login  
 alias biocluster='ssh -XY -o ServerAliveInterval=30 NETID@biocluster.ucr.edu'`  
 
