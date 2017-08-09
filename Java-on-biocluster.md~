@@ -1,24 +1,26 @@
-## How to login to biocluster 
+## Using Java-based software on biocluster 
+Many common bioinformatics tools (GATK, Picard) are written as java applications. In order to use these software on the cluster (without installing it in your own home directory), you must specify the absolute path to the .jar file. 
 
-Open a terminal application. 
+Example: Using Picard, must be logged into biocluster
+1. Load the module
+`# check to see if module exists
+module avail picard 
 
-Enter the following command, replacing your UCR NetID for NETID 
+--------------------- /opt/linux/centos/7.x/x86_64/modules ---------------------
+picard/1.130           picard/2.10.0(default) picard/2.6.0
 
-`ssh -XY NETID@biocluster.ucr.edu`
-Note: the -XY flag is not required to login. It enables X11 forwarding (required for generating X11 windows in your session, useful for R graphics visualization).
+module load picard`
+2. Find path of .jar file
+`env | grep -i picard`
+`PICARDDIR=/opt/linux/centos/7.x/x86_64/pkgs/picard/2.10.0/lib 
+...(bunch of stuff)...
+PICARD=/opt/linux/centos/7.x/x86_64/pkgs/picard/2.10.0/lib/picard.jar
+...(bunch of stuff)...`
 
-You will be prompted for your password. The password will not be displayed as you type it. Press enter when done.   
+or alternatively 
+`echo $PICARD`
 
-For more information, see the HPCC manual [here.](http://hpcc.ucr.edu/manuals_linux-cluster_intro.html)
-
-### Making biocluster login easier next time
-To save keystrokes, we can create an alias to make login to biocluster easier next time. 
-
-cd to your home directory 
-`cd` (ENTER)
-and edit your `.bash_profile` (if on MacOS) or `.bashrc` or `.profile` on Linux. 
-`nano .bash_profile`
-Add the following to this file and save (Ctrl-O, ENTER, Ctrl-X)
-`## biocluster login
-alias biocluster='ssh -XY -o ServerAliveInterval=30 NETID@biocluster.ucr.edu'`
-The `-o ServerAliveInterval=30` sends a signal to biocluster to keep your session alive for at least 30 minutes. This reduces the tendency of the server to kick you off when you're idle. 
+3. Specify path when running software 
+`java -jar /opt/linux/centos/7.x/x86_64/pkgs/picard/2.10.0/lib/picard.jar CreateSequenceDictionary \
+REFERENCE=Arabidopsis_thaliana.TAIR10.Pt.fa
+OUTPUT=Arabidopsis_thaliana.TAIR10.Pt.fa.dict`

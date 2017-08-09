@@ -2,7 +2,8 @@
 Many common bioinformatics tools (GATK, Picard) are written as java applications. In order to use these software on the cluster (without installing it in your own home directory), you must specify the absolute path to the .jar file. 
 
 Example: Using Picard, must be logged into biocluster
-1. Load the module
+1. Load the module  
+
 `# check to see if module exists
 module avail picard 
 
@@ -10,17 +11,22 @@ module avail picard
 picard/1.130           picard/2.10.0(default) picard/2.6.0
 
 module load picard`
-2. Find path of .jar file
-`env | grep -i picard`
+
+2. Find path of .jar file  
+
+`env | grep -i picard`  
+
 `PICARDDIR=/opt/linux/centos/7.x/x86_64/pkgs/picard/2.10.0/lib 
-...(bunch of stuff)...
+...(bunch of stuff)...  
+
 PICARD=/opt/linux/centos/7.x/x86_64/pkgs/picard/2.10.0/lib/picard.jar
 ...(bunch of stuff)...`
 
 or alternatively 
-`echo $PICARD`
+`echo $PICARD`  
 
-3. Specify path when running software 
+3. Specify path when running software  
+ 
 `java -jar /opt/linux/centos/7.x/x86_64/pkgs/picard/2.10.0/lib/picard.jar CreateSequenceDictionary \
 REFERENCE=Arabidopsis_thaliana.TAIR10.Pt.fa
 OUTPUT=Arabidopsis_thaliana.TAIR10.Pt.fa.dict`
