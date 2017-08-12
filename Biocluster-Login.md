@@ -13,7 +13,7 @@ You will be prompted for your password. The password will not be displayed as yo
 For more information, see the HPCC manual [here.](http://hpcc.ucr.edu/manuals_linux-cluster_intro.html)
 
 ### Making biocluster login easier next time
-To save keystrokes, we can create an alias to make login to biocluster easier next time. 
+To save keystrokes, we can create an alias to make login to biocluster easier next time. Note, this can also be accomplished by editing ssh config (not covered here).   
 
 cd to your home directory
  
