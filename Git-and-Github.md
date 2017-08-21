@@ -27,9 +27,9 @@ Alternatively, installation instructions are provided by GitHub [here](https://h
 ### Great, I have git installed and I've signed up for an account on GitHub... how do I use this thing? 
 At first learning to use git might seem daunting, but don't fear, you'll be pushing and pulling in no time! Here's some resources to help:   
 
-Code School has a nice interactive tutorial that teaches the basics of git in 15 minutes. Code School requires a subscription but the tutorial is hosted by GitHub for [free](https://try.github.io/levels/1/challenges/1). 
+1. Code School has a nice interactive tutorial that teaches the basics of git in 15 minutes. Code School requires a subscription but the tutorial is hosted by GitHub for [free](https://try.github.io/levels/1/challenges/1). 
 
-GitHub has numerous guides to teach users how to use their platform. The [Hello World guide](https://guides.github.com/activities/hello-world/) provides a nice intro to GitHub for the uninitiated.  
+2. GitHub has numerous guides to teach users how to use their platform. The [Hello World guide](https://guides.github.com/activities/hello-world/) provides a nice intro to GitHub for the uninitiated.  
 
 
 
