@@ -1,7 +1,7 @@
 ## Foraying into Bioinformatics 
 
 ### You'll need a terminal 
-To do any bioinformatics work, you must have access to a unix terminal running the [bash shell](https://en.wikipedia.org/wiki/Bash_(Unix_shell).      
+To do any bioinformatics work, you must have access to a unix terminal running the [bash shell](https://en.wikipedia.org/wiki/Bash_(Unix_shell)).      
 
 #### Mac and Linux:  
 
@@ -12,7 +12,7 @@ Some folks prefer to use [iTerm](https://www.iterm2.com) on MacOS for its expand
 #### Windows:  
 [Cygwin](https://www.cygwin.com) is probably the best terminal emulator for Windows. Windows 10 also has a bash shell installed that can be [enabled](https://www.laptopmag.com/articles/use-bash-shell-windows-10). 
 
-If you only need access to biocluster and have NO plans to run scripts locally, check out [mobaxterm](https://mobaxterm.mobatek.net) or [PuTTY](http://www.putty.org)
+If you only need access to biocluster and have NO plans to run scripts locally, check out [mobaxterm](https://mobaxterm.mobatek.net) or [PuTTY](http://www.putty.org). 
 
 ### FTP clients make life easier
 FTP (file transfer protocol) clients are GUI applications that make it easy to transfer files between two remote computers (e.g. from your system to the biocluster and vice versa)
@@ -30,7 +30,7 @@ The [High-Performance Computing Center](http://hpcc.ucr.edu/index.html) @ UCR ha
 
 Folks in the lab have also had success using [Practical Computing for Biologists](http://practicalcomputing.org) to learn the command line, regular expressions, and programming in Python 2.  
 
-
+Vince Buffalo's [Bioinformatics Data Skills](http://vincebuffalo.org/book/) is probably the best book for learning how to do bioinformatics, but assumes that you're already comfortable using the command line.  
 
  
 
