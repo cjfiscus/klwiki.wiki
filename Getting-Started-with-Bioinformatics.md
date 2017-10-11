@@ -1,0 +1,42 @@
+## Foraying into Bioinformatics 
+
+### You'll need a terminal 
+To do any bioinformatics work, you must have access to a unix terminal running the [bash shell](https://en.wikipedia.org/wiki/Bash_(Unix_shell).      
+
+#### Mac and Linux:  
+
+Linux and MacOS both have built in unix terminals that are sufficient for bioinformatics.   
+
+Some folks prefer to use [iTerm](https://www.iterm2.com) on MacOS for its expanded features compared to the default Terminal. 
+
+#### Windows:  
+[Cygwin](https://www.cygwin.com) is probably the best terminal emulator for Windows. Windows 10 also has a bash shell installed that can be [enabled](https://www.laptopmag.com/articles/use-bash-shell-windows-10). 
+
+If you only need access to biocluster and have NO plans to run scripts locally, check out [mobaxterm](https://mobaxterm.mobatek.net) or [PuTTY](http://www.putty.org)
+
+### FTP clients make life easier
+FTP (file transfer protocol) clients are GUI applications that make it easy to transfer files between two remote computers (e.g. from your system to the biocluster and vice versa)
+
+[Cyberduck](https://cyberduck.io/?l=en) and [FileZilla](https://filezilla-project.org) are good options for MacOS and Windows.  
+
+### You'll need a biocluster account 
+You'll need to contact the [biocluster administrators](mailto:support@biocluster.ucr.edu) to request an account. Be sure to CC Dan on the email. 
+
+### Okay how do I use all this stuff? 
+
+If you need to get up and running on the command line (terminal) quickly, check out the Korf lab's [Command Line Bootcamp](http://korflab.ucdavis.edu/bootcamp.html).  
+
+The [High-Performance Computing Center](http://hpcc.ucr.edu/index.html) @ UCR has [manuals](http://hpcc.ucr.edu/manuals_linux-basics_intro.html) that explain how to use unix and how to log into biocluster. 
+
+Folks in the lab have also had success using [Practical Computing for Biologists](http://practicalcomputing.org) to learn the command line, regular expressions, and programming in Python 2.  
+
+
+
+ 
+
+
+
+
+
+
+
