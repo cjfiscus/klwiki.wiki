@@ -38,3 +38,9 @@ java -jar /opt/linux/centos/7.x/x86_64/pkgs/picard/2.10.0/lib/picard.jar CreateS
 REFERENCE=Arabidopsis_thaliana.TAIR10.Pt.fa \
 OUTPUT=Arabidopsis_thaliana.TAIR10.Pt.fa.dict
 ```
+or
+```bash
+java -jar $PICARD CreateSequenceDictionary \
+REFERENCE=Arabidopsis_thaliana.TAIR10.Pt.fa \
+OUTPUT=Arabidopsis_thaliana.TAIR10.Pt.fa.dict
+```
