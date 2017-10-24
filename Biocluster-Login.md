@@ -64,6 +64,3 @@ chmod 644 authorized_keys2
 logout
 ```
 
-
-Add your the client 
-
