@@ -12,8 +12,8 @@ You will be prompted for your password. The password will not be displayed as yo
 
 For more information, see the HPCC manual [here.](http://hpcc.ucr.edu/manuals_linux-cluster_intro.html)
 
-### Making biocluster login easier next time
-To save keystrokes, we can create an alias to make login to biocluster easier next time. Note, this can also be accomplished by editing ssh config (not covered here).   
+### Making biocluster login easier next time with aliases 
+To save keystrokes, we can create an alias to make login to biocluster easier next time.   
 
 cd to your home directory
  
@@ -34,3 +34,36 @@ alias biocluster='ssh -XY -o ServerAliveInterval=30 NETID@biocluster.ucr.edu'
 ```
 
 The `-o ServerAliveInterval=30` sends a signal to biocluster to keep your session alive for at least 30 minutes. This reduces the tendency of the server to kick you off when you're idle. 
+
+
+### Biocluster login with saved password (ssh keys)
+Secure Shell or ssh provides a way to login to a remote server without typing your password every time. Essentially, the server recognizes your computer and username and does a handshake and lets you in. More info on this topic [here](https://en.wikipedia.org/wiki/Secure_Shell).
+
+On your local machine, cd to your home directory and generate a ssh keypair (private + public key)
+```bash
+cd
+ssh-keygen -t rsa -b 4096 "NETID@ucr.edu"
+
+## password prompt, this is a new password, not your email or biocluster password
+```
+
+Copy public key from your computer to biocluster
+```bash
+ scp ~/.ssh/id_rsa.pub NETID@biocluster.ucr.edu:.ssh/laptopkey.pub
+```
+Login to biocluster
+```bash
+ssh NETID@biocluster.ucr.edu
+```
+Add your public key to the list of authorized keys and give the proper permissions
+
+```bash
+cd .ssh
+cat laptopkey.pub >> authorized_keys2
+chmod 644 authorized_keys2
+logout
+```
+
+
+Add your the client 
+
