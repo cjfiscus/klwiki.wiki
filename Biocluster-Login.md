@@ -42,14 +42,22 @@ Secure Shell or ssh provides a way to login to a remote server without typing yo
 On your local machine, cd to your home directory and generate a ssh keypair (private + public key)
 ```bash
 cd
-ssh-keygen -b 2048
+ssh-keygen -t rsa -b 4096 -C "NETID@ucr.edu"
 ## hit enter to save to default filename  
 ## password prompt, this is a new password, not your email or biocluster password
+```
+Add the key to ssh-agent
+
+```bash
+eval "$(ssh-agent -s)"
+## Agent pid 59566
+
+ssh-add -K ~/.ssh/id_rsa 
 ```
 
 Copy public key from your computer to biocluster
 ```bash
- scp ~/.ssh/id_rsa.pub NETID@biocluster.ucr.edu:.ssh/laptopkey.pub
+ scp ~/.ssh/id_rsa.pub NETID@biocluster.ucr.edu:.ssh/id_rsa.pub
 ```
 Login to biocluster
 ```bash
@@ -59,8 +67,9 @@ Add your public key to the list of authorized keys and give the proper permissio
 
 ```bash
 cd .ssh
-cat laptopkey.pub >> authorized_keys2
-chmod 644 authorized_keys2
+cat id_rsa.pub >> authorized_keys 
+chmod 644 authorized_keys
 logout
 ```
+
 
