@@ -42,8 +42,8 @@ Secure Shell or ssh provides a way to login to a remote server without typing yo
 On your local machine, cd to your home directory and generate a ssh keypair (private + public key)
 ```bash
 cd
-ssh-keygen -t rsa -b 4096 "NETID@ucr.edu"
-
+ssh-keygen -b 2048
+## hit enter to save to default filename  
 ## password prompt, this is a new password, not your email or biocluster password
 ```
 
