@@ -10,9 +10,9 @@ Linux and MacOS both have built in unix terminals that are sufficient for bioinf
 Some folks prefer to use [iTerm](https://www.iterm2.com) on MacOS for its expanded features compared to the default Terminal. 
 
 #### Windows:  
-[Cygwin](https://www.cygwin.com) is probably the best terminal emulator for Windows. Windows 10 also has a bash shell installed that can be [enabled](https://www.laptopmag.com/articles/use-bash-shell-windows-10). 
+[Cygwin](https://www.cygwin.com) or [cmder](http://cmder.net) are probably the best terminal emulators for Windows. Windows 10 also has a bash shell installed that can be [enabled](https://www.laptopmag.com/articles/use-bash-shell-windows-10). 
 
-If you only need access to biocluster and have NO plans to run scripts locally, check out [mobaxterm](https://mobaxterm.mobatek.net) or [PuTTY](http://www.putty.org). 
+If you only need access to biocluster and have **NO** plans to run scripts locally, check out [mobaxterm](https://mobaxterm.mobatek.net) or [PuTTY](http://www.putty.org). 
 
 ### FTP clients make life easier
 FTP (file transfer protocol) clients are GUI applications that make it easy to transfer files between two remote computers (e.g. from your system to the biocluster and vice versa)
