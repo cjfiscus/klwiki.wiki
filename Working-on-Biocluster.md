@@ -3,7 +3,8 @@ The biocluster is a computing cluster hosted by the [UCR High-Performance Comput
 
 This page is intended as a quick reference to help you get up and running ASAP on the cluster. More extensive documentation is found [here](http://hpcc.ucr.edu/manuals_linux-cluster_intro.html).  
 
-[Logging in](Biocluster-Login)
+[Logging in](Biocluster-Login)  
+
 [Running Java programs](Java-on-biocluster)
 
 ## Working with Modules
@@ -46,16 +47,16 @@ To submit jobs to the compute nodes your script must be a bash script with a spe
 ```bash
 #!/bin/bash -l # shebang line that says run this in bash
 
-#SBATCH --nodes=1 # 99.999999999999% of the time this stays 1
-#SBATCH --ntasks=10 # number of CPU (threads) to use
-#SBATCH --cpus-per-task=1 # how many CPUs to assign to each task (almost always 1) 
-#SBATCH --mem-per-cpu=1G # how much memory to use per CPU. Total memory is mem-per-cpu * #CPUs
-#SBATCH --time=1-00:15:00     # time, 1 day and 15 minutes
-#SBATCH --output=my.stdout # where to write the standard out file 
-#SBATCH --mail-user=useremail@address.com # get emails for when your job starts and fails
-#SBATCH --mail-type=ALL # send all the possible emails
-#SBATCH --job-name="just_a_test" # name that you'll see when checking on your running job 
-#SBATCH -p intel # which partition to run on. Intel is default. Options:  intel, batch, highmem, gpu
+#SBATCH --nodes=1				# 99.999999999999% of the time this stays 1
+#SBATCH --ntasks=10				# number of CPU (threads) to use
+#SBATCH --cpus-per-task=1			# how many CPUs to assign to each task (almost always 1) 
+#SBATCH --mem-per-cpu=1G			# how much memory to use per CPU. Total memory is mem-per-cpu * #CPUs
+#SBATCH --time=1-00:15:00			# time, 1 day and 15 minutes
+#SBATCH --output=my.stdout 			# where to write the standard out file 
+#SBATCH --mail-user=useremail@address.com	# get emails for when your job starts and fails
+#SBATCH --mail-type=ALL 			# send all the possible emails
+#SBATCH --job-name="just_a_test"		# name that you'll see when checking on your running job 
+#SBATCH -p intel 				# which partition to run on. Intel is default. Options:  intel, batch, highmem, gpu
 
 amazing commands to do extraordinary things
 ```
