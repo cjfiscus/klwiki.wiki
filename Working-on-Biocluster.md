@@ -1,0 +1,81 @@
+# Working on Biocluster
+The biocluster is a computing cluster hosted by the [UCR High-Performance Computing Center](http://hpcc.ucr.edu/) that we use for all of our high performance computing. The biocluster is running CentOS and uses a slurm queuing system. All interactions with the cluster are done through a command line interface.  
+
+This page is intended as a quick reference to help you get up and running ASAP on the cluster. More extensive documentation is found [here](http://hpcc.ucr.edu/manuals_linux-cluster_intro.html).  
+
+[Logging in](Biocluster-Login)
+[Running Java programs](Java-on-biocluster)
+
+## Working with Modules
+For convenience, software is installed on the cluster as modules. To see a list of **all** the software currently installed on the cluster: 
+```bash
+module avail 
+```
+To find something specific:
+```bash
+module avail samtools
+```
+
+If the software you would like to run is not installed on the cluster, you can request that it be installed by emailing [the amazing biocluster admins](mailto: support@biocluster.ucr.edu). Usually the requested software is installed within 72 hours.  
+
+To use installed software, you must first load the proper module:
+```bash
+module load samtools # loads the default version OR
+module load samtools/1.3 # loads a specific version 
+```
+Software can also be unloaded (to prevent conflicts from changing versions, etc.)
+```bash
+module unload samtools
+```
+To see what modules are currently loaded (and available for use)
+```bash
+module list
+```
+
+## Working interactively 
+The primary way that folks work on biocluster is to submit jobs (scripts) to the queueing system and have the work delegated to the compute nodes. However, sometimes it's convenient to work in an interactive fashion. Working interactively on the headnodes (where you are when you login) is frowned upon and will result in recurring nightmares featuring scary clowns.  
+
+To work interactively, one should allocate appropriate resources and work on a compute node:
+```bash
+## Give me an hour on the short partition with 10 cpus and 8GB of RAM
+srun --x11 --partition=short --mem=8gb --cpus-per-task 10 --ntasks 1 --time 1:00:00 --pty bash -l 
+```
+
+## Submitting jobs to compute nodes
+To submit jobs to the compute nodes your script must be a bash script with a special header:
+```bash
+#!/bin/bash -l # shebang line that says run this in bash
+
+#SBATCH --nodes=1 # 99.999999999999% of the time this stays 1
+#SBATCH --ntasks=10 # number of CPU (threads) to use
+#SBATCH --cpus-per-task=1 # how many CPUs to assign to each task (almost always 1) 
+#SBATCH --mem-per-cpu=1G # how much memory to use per CPU. Total memory is mem-per-cpu * #CPUs
+#SBATCH --time=1-00:15:00     # time, 1 day and 15 minutes
+#SBATCH --output=my.stdout # where to write the standard out file 
+#SBATCH --mail-user=useremail@address.com # get emails for when your job starts and fails
+#SBATCH --mail-type=ALL # send all the possible emails
+#SBATCH --job-name="just_a_test" # name that you'll see when checking on your running job 
+#SBATCH -p intel # which partition to run on. Intel is default. Options:  intel, batch, highmem, gpu
+
+amazing commands to do extraordinary things
+```
+
+## Getting information on completed jobs
+```bash
+sacct -j <jobid> --format=JobID,JobName,MaxRSS,Elapsed
+```
+
+## Copying files to/ from biocluster
+This can be done from the command line-  
+Copy to the cluster
+```bash
+rsync -av --progress LOCAL_FOLDER/ NETID@biocluster.ucr.edu:BIOCLUSTER_FOLDER/
+```
+Copy from the cluster
+```
+rsync -av --progress NETID@biocluster.ucr.edu:BIOCLUSTER_FOLDER/ LOCAL_FOLDER/
+```
+Most folks prefer to use a FTP client such as [Cyberduck](https://cyberduck.io/?l=en) or [FileZilla](https://filezilla-project.org) to transfer files to and from the cluster. 
+
+## Checking your account usage
+[Login to Biocluster dashboard](https://dashboard.bioinfo.ucr.edu/)
