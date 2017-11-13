@@ -46,12 +46,13 @@ Alternatively, one can move into the testing node, owl, which is allocated for t
 ```bash
 ssh owl
 ```
-While working in a testing node it is often useful to ensure you aren't logged out at any time. Tmux is a command that allows you continuous access to the node essentially sending an "I'm still here" signal.
+While working in a testing node it is often useful to ensure you aren't logged out at any time. [Tmux](https://github.com/tmux/tmux/wiki) is a terminal multiplexer that allows you continuous access to the node essentially sending an "I'm still here" signal. It also has alot of other cool features like splitting your terminal window into multiple "sessions". See above link for details.  
+
 To use tmux:
 ```bash
 ssh owl
 tmux
-now I can use my awesome commands without worrying about hogging memory and being logged out!
+## now I can use my awesome commands without worrying about hogging memory and being logged out!
 ```
 Then continue using the cluster as normal without giving anyone else headaches by working on the headnode.
 Keep in mind that logging in to owl and tmux will cause you to have to log out of each as well when ending your session.
@@ -73,7 +74,7 @@ To submit jobs to the compute nodes your script must be a bash script with a spe
 #SBATCH --job-name="just_a_test"		# name that you'll see when checking on your running job 
 #SBATCH -p intel 				# which partition to run on. Intel is default. Options:  intel, batch, highmem, gpu
 
-amazing commands to do extraordinary things
+# amazing commands to do extraordinary things
 ```
 
 ## Getting information on completed jobs
