@@ -42,6 +42,21 @@ To work interactively, one should allocate appropriate resources and work on a c
 srun --x11 --partition=short --mem=8gb --cpus-per-task 10 --ntasks 1 --time 1:00:00 --pty bash -l 
 ```
 
+Alternatively, one can move into the testing node, owl, which is allocated for testing jobs interactively:
+```bash
+ssh owl
+```
+While working in a testing node it is often useful to ensure you aren't logged out at any time. Tmux is a command that allows you continuous access to the node essentially sending an "I'm still here" signal.
+To use tmux:
+```bash
+ssh owl
+tmux
+now I can use my awesome commands without worrying about hogging memory and being logged out!
+```
+Then continue using the cluster as normal without giving anyone else headaches by working on the headnode.
+Keep in mind that logging in to owl and tmux will cause you to have to log out of each as well when ending your session.
+
+
 ## Submitting jobs to compute nodes
 To submit jobs to the compute nodes your script must be a bash script with a special header:
 ```bash
