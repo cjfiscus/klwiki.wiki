@@ -77,10 +77,20 @@ To submit jobs to the compute nodes your script must be a bash script with a spe
 # amazing commands to do extraordinary things
 ```
 
+## Getting information on running jobs
+```bash
+scontrol show jobid <jobid>
+```
+
 ## Getting information on completed jobs
 ```bash
 sacct -j <jobid> --format=JobID,JobName,MaxRSS,Elapsed
 ```
+
+## Seeing what jobs you have running
+```bash
+squeue -u <netid> 
+``` 
 
 ## Copying files to/ from biocluster
 This can be done from the command line-  
