@@ -28,7 +28,8 @@ If you need to get up and running on the command line (terminal) quickly, check 
 
 The [High-Performance Computing Center](http://hpcc.ucr.edu/index.html) @ UCR has [manuals](http://hpcc.ucr.edu/manuals_linux-basics_intro.html) that explain how to use unix and how to log into biocluster. 
 
-Folks in the lab have also had success using [Practical Computing for Biologists](http://practicalcomputing.org) to learn the command line, regular expressions, and programming in Python 2. However, Python 2 is [on its way out](https://pythonclock.org/).    
+Folks in the lab have also had success using [Practical Computing for Biologists](http://practicalcomputing.org) to learn the command line, regular expressions, and programming in Python 2. However, Python 2 is [on its way out](https://pythonclock.org/).  
+    
 Vince Buffalo's [Bioinformatics Data Skills](http://vincebuffalo.org/book/) is probably the best book for learning how to do bioinformatics, but assumes that you're already comfortable using the command line.  
 
 Shawn O'Neil's [A Primer for Computational Biology](http://library.open.oregonstate.edu/computationalbiology/) is free and teaches the Unix command line, Python, and R. 
