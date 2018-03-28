@@ -11,6 +11,7 @@ In order to use GitHub, git must first be installed on your computer.
 1. If you don't have one already, make an account on [GitHub](https://github.com).  
 2. Download and install git for your operating system from [here](https://git-scm.com/downloads). 
 If you are running MacOS and have [Homebrew](https://brew.sh/) installed, you can install git like this:  
+
 ```bash
 brew update  
 brew install git
