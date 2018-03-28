@@ -4,7 +4,6 @@ Git is a version control system that was created by Linus Torvalds, the creator 
 
 Github is a home for git on the internet.  Using GitHub, multiple users can collaborate on a single project (called a repository) using git.   
 
-
 ## Installing Git and Using Github
 In order to use GitHub, git must first be installed on your computer. 
 
