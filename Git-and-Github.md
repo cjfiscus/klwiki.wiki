@@ -31,5 +31,22 @@ At first learning to use git might seem daunting, but don't fear, you'll be push
 
 2. GitHub has numerous guides to teach users how to use their platform. The [Hello World guide](https://guides.github.com/activities/hello-world/) provides a nice intro to GitHub for the uninitiated.  
 
+3. Codecadamy also has interactive [lessons](https://www.codecademy.com/learn/learn-git) on using git which helps you understand the role of different git commands. It helps, especially when you're starting out, to understand the staging, committing, pushing, and pulling system that will enable you to effectively use github. 
+
+
+Long story short, once you have git and your cluster connected, to use git from the command line you're going to need these commands. 
+```bash
+git clone <repository link copied from github>
+
+git pull
+
+git status
+
+git add <file>
+
+git commit <file> -m "commit message"
+
+git push
+```
 
 
