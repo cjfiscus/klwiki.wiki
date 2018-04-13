@@ -23,7 +23,7 @@
 
 **UCR Intel Science Fair**  
 
-**MARC U*/ RISE/ SALSA**  
+**MARC U/ RISE/ SALSA**  
 
 **California State Science Fair** – Applying directly or CEPCEB   
 
