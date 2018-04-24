@@ -82,6 +82,12 @@ To submit jobs to the compute nodes your script must be a bash script with a spe
 scontrol show jobid <jobid>
 ```
 
+## Updating a currently running job
+```bash
+## Example: Let's send a job running on intel to the batch partition
+scontrol update jobid=<jobid> partition=batch
+```
+
 ## Getting information on completed jobs
 ```bash
 sacct -j <jobid> --format=JobID,JobName,MaxRSS,Elapsed
