@@ -33,6 +33,9 @@ To see what modules are currently loaded (and available for use)
 module list
 ```
 
+## Working with Python  
+Biocluster is now using conda to manage python versions/ packages. Information for how to setup a python environment are listed [here](http://hpcc.ucr.edu/manuals_linux-cluster_package-manage.html).
+
 ## Working interactively 
 The primary way that folks work on biocluster is to submit jobs (scripts) to the queueing system and have the work delegated to the compute nodes. However, sometimes it's convenient to work in an interactive fashion. Working interactively on the headnodes (where you are when you login) is frowned upon and will result in recurring nightmares featuring scary clowns.  
 
