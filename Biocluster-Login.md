@@ -20,7 +20,7 @@ cd to your home directory
 ```bash
 cd 
 ```
-and edit your `.bash_profile` (if on MacOS) or `.bashrc` or `.profile` on Linux.  
+and edit your `.bash_profile` (if on MacOS) or `.bashrc` or `.profile` on Linux [or `.zshrc if running zsh ;-)].  
  
 ```bash
 nano .bash_profile  
@@ -35,6 +35,7 @@ alias biocluster='ssh -XY -o ServerAliveInterval=30 NETID@biocluster.ucr.edu'
 
 The `-o ServerAliveInterval=30` sends a signal to biocluster to keep your session alive for at least 30 minutes. This reduces the tendency of the server to kick you off when you're idle. 
 
+Then restart your terminal for the changes to take effect.  
 
 ### Biocluster login with saved password (ssh keys)
 Secure Shell or ssh provides a way to login to a remote server without typing your password every time. Essentially, the server recognizes your computer and username and does a handshake and lets you in. More info on this topic [here](https://en.wikipedia.org/wiki/Secure_Shell).
