@@ -4,13 +4,13 @@ Git is a version control system that was created by Linus Torvalds, the creator 
 
 Github is a home for git on the internet.  Using GitHub, multiple users can collaborate on a single project (called a repository) using git.   
 
-
 ## Installing Git and Using Github
 In order to use GitHub, git must first be installed on your computer. 
 
 1. If you don't have one already, make an account on [GitHub](https://github.com).  
 2. Download and install git for your operating system from [here](https://git-scm.com/downloads). 
 If you are running MacOS and have [Homebrew](https://brew.sh/) installed, you can install git like this:  
+
 ```bash
 brew update  
 brew install git
@@ -31,5 +31,22 @@ At first learning to use git might seem daunting, but don't fear, you'll be push
 
 2. GitHub has numerous guides to teach users how to use their platform. The [Hello World guide](https://guides.github.com/activities/hello-world/) provides a nice intro to GitHub for the uninitiated.  
 
+3. Codecadamy also has interactive [lessons](https://www.codecademy.com/learn/learn-git) on using git which helps you understand the role of different git commands. It helps, especially when you're starting out, to understand the staging, committing, pushing, and pulling system that will enable you to effectively use github. 
+
+
+Long story short, once you have git and your cluster connected, to use git from the command line you're going to need these commands. 
+```bash
+git clone <repository link copied from github>
+
+git pull
+
+git status
+
+git add <file>
+
+git commit <file> -m "commit message"
+
+git push
+```
 
 
