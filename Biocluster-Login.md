@@ -20,7 +20,7 @@ cd to your home directory
 ```bash
 cd 
 ```
-and edit your `.bash_profile` (if on MacOS) or `.bashrc` or `.profile` on Linux [or `.zshrc if running zsh ;-)].  
+and edit your `.bash_profile` (if on MacOS) or `.bashrc` or `.profile` on Linux [or `.zshrc` if running zsh ;-)].  
  
 ```bash
 nano .bash_profile  
