@@ -1,5 +1,5 @@
 ## Using Java-based software on biocluster 
-Many common bioinformatics tools (GATK, Picard) are written as java applications. In order to use these software on the cluster (without installing it in your own home directory), you must specify the absolute path to the .jar file. 
+Many common bioinformatics tools (e.g. Picard) are written as java applications. In order to use these software on the cluster (without installing it in your own home directory), you must specify the absolute path to the .jar file. 
 
 Example: Using Picard, must be logged into biocluster
 1. Load the module  
