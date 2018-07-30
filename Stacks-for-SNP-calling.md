@@ -4,25 +4,34 @@ Stacks is a user friendly program for calling SNPs (http://catchenlab.life.illin
 ## De Novo approach
 ###########################################################
 
+#load module
+```bash
 module load stacks/2.0
+```
 
 #make need directories
+```bash
 mkdir demultiplex
 mkdir de_novo_wrapper
+```
 
 #process radtags, new addition of removing low quality reads and truncating all reads to 125 bp to get around inital #warnings that all sequences were not same length
 
+```bash
 process_radtags -f /rhome/user/shared/SEQ_RUNS/date/FASTQ/sample.fastq.gz -i gzfastq --inline_null -e 'kpnI' -b barcodeIDS.txt -o demultiplex -q -t 125 --adapter_1 TACACGACGCTCTTCCGATCT
-
+```
 
 #use the denovo_map.pl wrapper to run through pstacks, cstacks, and sstacks using default parameters to start
 
+```bash
 /opt/linux/centos/7.x/x86_64/pkgs/stacks/2.0/bin/denovo_map.pl --samples demultiplex --popmap population_map.txt -o de_novo_wrapper -T 16
+```
 
 #version 1.4 tried to load all data at once, version 2 goes by chromosome, which should work better for memory purposes
 #-r option requires a percentage of individuals to have a particular SNP before being exported
-
+```bash
 populations --batch_size 1 -P de_novo_wrapper -M population_map.txt -t 8 --write_single_snp --fstats --ordered_export --vcf --plink --genepop --structure -r 60
+```
 
 #output format options
 #plink format
