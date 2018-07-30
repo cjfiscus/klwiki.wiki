@@ -3,7 +3,9 @@ Preferred methods are either maximum-likelihood with Garli (for small datasets, 
 For more details and tutorials, e-mail Jacob (jlandis@ucr.edu)
 
 ################################################################
+
 Garli
+
 ################################################################
 
 First, perform multiple sequence alignment with MAFFT. Other programs work well too, but MAFFT will determine if all of your sequences are in the same direction, which is important if they have been downloaded from Genbank
@@ -23,7 +25,9 @@ Need to be in the same directory as the configuration file and alignment.
 
 
 ################################################################
+
 RAxML
+
 ################################################################
 
 Create multiple sequence alignment as described above. If concatenation approach is desired, concatenate all alignments to one alignment file using SequenceMatrix. Then determine models of evolution using PartitionFinder
@@ -65,7 +69,9 @@ raxmlHPC-PTHREADS-SSE3 -f a -m GTRGAMMA -q partition_scheme.txt -s Targeted_75_t
 ```
 
 ################################################################
+
 MrBayes
+
 ################################################################
 
 With the concatenated nexus file, need to include a Bayes block with the settings to run. Examples would be:
