@@ -34,39 +34,41 @@ populations --batch_size 1 -P de_novo_wrapper -M population_map.txt -t 8 --write
 ```
 
 #output format options
-#plink format
-#--plink
-#beagle format
-#--beagle
-#structure format
-#--structure
-#phylip format
-#--phylip
-#GenePop
-#--genepop
+#plink format --plink
+#beagle format --beagle
+#structure format --structure
+#phylip format --phylip
+#GenePop --genepop
 
 ###########################################################
 ## Reference guided approach
 ###########################################################
 
+#load module
+```bash
 module load stacks/2.0
+```
 
 #make need directories
+```bash
 mkdir demultiplex
 mkdir ref_wrapper_2.0
-
+```
 
 #process radtags
+```bash
 process_radtags -f /rhome/user/shared/SEQ_RUNS/date/FASTQ/file.fastq.gz -i gzfastq --inline_null -e 'kpnI' -b Barcodes.txt -o demultiplex
+```
 
 #need to run demultiplexed samples through BWA to map to reference genome, convert SAM to BAM, then sort
 #example lines of code for this
-
+```bash
 bwa mem -t 8 -R "@RG\tID:45_1_A01_GACCCC\tSM:45_1\tPL:Illumina\tPU:HVTWWBGXY.1.GACCCC\tLB:Library1" -M /rhome/user/shared/GENOMES/150831_barley_pseudomolecules.fasta Barcode_files/45_1.fq > 45_1_bwa_mem.sam
 bwa mem -t 8 -R "@RG\tID:46_1_B01_ACTGTAA\tSM:46_1\tPL:Illumina\tPU:HVTWWBGXY.1.ACTGTAA\tLB:Library1" -M /rhome/jlandis/user/GENOMES/150831_barley_pseudomolecules.fasta Barcode_files/46_1.fq > 46_1_bwa_mem.sam
+```
+#convert SAM to BAM, then sort
 
 ```bash
-#convert SAM to BAM, then sort
 #
 if [[ $start_step -le 1 ]]
 then
@@ -80,6 +82,7 @@ fi
 ```
 
 #Sort BAM for SNP calling
+```bash
 if [[ $start_step -le 2 ]]
 then
 	for file in bam_files/*_mem.bam
@@ -89,11 +92,17 @@ then
 		readid=$name
 		samtools sort -o sorted_bam_files/$readid.sorted.bam $file
 	done
-f
+fi
+```
 
 #use the ref.map wrapper to run through pstacks, cstacks, and sstacks
 #use -S to skip the database option
+
+```bash
 /opt/linux/centos/7.x/x86_64/pkgs/stacks/2.0/bin/ref_map.pl --samples Sorted_bam_files --popmap population_map.txt -o ref_wrapper_2.0 -T 16
+```
 
 #version 1.4 tried to load all data at once, version 2 goes by chromosome, which should work better for memory purproses
+```bash
 populations --batch_size 1 -P ref_wrapper_2.0 -M population_map.txt -t 8 --write_single_snp --fstats --ordered_export --vcf --plink --genepop --structure -r 60
+```
