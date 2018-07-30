@@ -69,8 +69,7 @@ bwa mem -t 8 -R "@RG\tID:46_1_B01_ACTGTAA\tSM:46_1\tPL:Illumina\tPU:HVTWWBGXY.1.
 #convert SAM to BAM, then sort
 
 ```bash
-#
-if [[ $start_step -le 1 ]]
+if
 then
 	for file in *.sam
 	do
@@ -83,12 +82,12 @@ fi
 
 #Sort BAM for SNP calling
 ```bash
-if [[ $start_step -le 2 ]]
+if
 then
-	for file in bam_files/*_mem.bam
+	for file in bam_files/*.bam
 	do
 		echo "Sort $file"
-		name=`basename $file _mem.bam`
+		name=`basename $file .bam`
 		readid=$name
 		samtools sort -o sorted_bam_files/$readid.sorted.bam $file
 	done
