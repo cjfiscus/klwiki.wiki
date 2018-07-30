@@ -19,7 +19,7 @@ echo export PATH=`pwd`:\$PATH >>~/.bashrc
 
 source ~/.bashrc
 
-# Looks like you may also need samtools
+# Will need to load samtools
 
 module load samtools
 
