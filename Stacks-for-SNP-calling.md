@@ -50,6 +50,7 @@ process_radtags -f /rhome/user/shared/SEQ_RUNS/date/FASTQ/file.fastq.gz -i gzfas
 
 #need to run demultiplexed samples through BWA to map to reference genome, convert SAM to BAM, then sort
 #example lines of code for this
+
 bwa mem -t 8 -R "@RG\tID:45_1_A01_GACCCC\tSM:45_1\tPL:Illumina\tPU:HVTWWBGXY.1.GACCCC\tLB:Library1" -M /rhome/user/shared/GENOMES/150831_barley_pseudomolecules.fasta Barcode_files/45_1.fq > 45_1_bwa_mem.sam
 bwa mem -t 8 -R "@RG\tID:46_1_B01_ACTGTAA\tSM:46_1\tPL:Illumina\tPU:HVTWWBGXY.1.ACTGTAA\tLB:Library1" -M /rhome/jlandis/user/GENOMES/150831_barley_pseudomolecules.fasta Barcode_files/46_1.fq > 46_1_bwa_mem.sam
 
