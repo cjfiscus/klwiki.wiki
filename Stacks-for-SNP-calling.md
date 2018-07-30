@@ -3,6 +3,7 @@ Stacks is a user friendly program for calling SNPs (http://catchenlab.life.illin
 ###########################################################
 ## De Novo approach
 ###########################################################
+
 module load stacks/2.0
 
 #make need directories
@@ -38,6 +39,7 @@ populations --batch_size 1 -P de_novo_wrapper -M population_map.txt -t 8 --write
 ###########################################################
 ## Reference guided approach
 ###########################################################
+
 module load stacks/2.0
 
 #make need directories
