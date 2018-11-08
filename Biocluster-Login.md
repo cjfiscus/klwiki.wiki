@@ -72,5 +72,8 @@ cat id_rsa.pub >> authorized_keys
 chmod 644 authorized_keys
 logout
 ```
-
+Note: on MacOS you need to set up a config file or the key won't be recognized when you restart your terminal. 
+```bash
+echo -e "Host *\n\tUseKeychain yes" >> ~/.ssh/config
+```
 
