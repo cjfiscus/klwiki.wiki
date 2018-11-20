@@ -34,7 +34,7 @@ module list
 ```
 
 ## Working with Python  
-Biocluster is now using conda to manage python versions/ packages. Information for how to setup a python environment are listed [here](http://hpcc.ucr.edu/manuals_linux-cluster_package-manage.html).
+Biocluster is now using conda to manage python versions/ packages. Information for how to setup a python environment are listed [here](http://hpcc.ucr.edu/manuals_linux-cluster_package-manage.html). The instructions are correct but folks in the lab have had more success using the anaconda2/anaconda3 modules over the miniconda2/miniconda3 modules. Be sure to unload miniconda2 when you login to biocluster.  
 
 ## Working interactively 
 The primary way that folks work on biocluster is to submit jobs (scripts) to the queueing system and have the work delegated to the compute nodes. However, sometimes it's convenient to work in an interactive fashion. Working interactively on the headnodes (where you are when you login) is frowned upon and will result in recurring nightmares featuring scary clowns.  
