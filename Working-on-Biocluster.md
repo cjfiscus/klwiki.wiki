@@ -115,3 +115,8 @@ Most folks prefer to use a FTP client such as [Cyberduck](https://cyberduck.io/?
 
 ## Checking your account usage
 [Login to Biocluster dashboard](https://dashboard.bioinfo.ucr.edu/)
+
+## Working in RStudio
+[Follow this link & login](https://rstudio.bioinfo.ucr.edu/auth-sign-in)
+
+
