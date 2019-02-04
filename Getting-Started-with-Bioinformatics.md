@@ -20,7 +20,7 @@ FTP (file transfer protocol) clients are GUI applications that make it easy to t
 [Cyberduck](https://cyberduck.io/?l=en) and [FileZilla](https://filezilla-project.org) are good options for MacOS and Windows.  
 
 ### You'll need a biocluster account 
-You'll need to contact the [biocluster administrators](mailto:support@biocluster.ucr.edu) to request an account. Be sure to CC Dan on the email. 
+You'll need to contact Dan for an account. 
 
 ### Okay how do I use all this stuff? 
 
