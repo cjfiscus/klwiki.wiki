@@ -14,13 +14,17 @@ Some folks prefer to use [iTerm](https://www.iterm2.com) on MacOS for its expand
 
 If you only need access to biocluster and have **NO** plans to run scripts locally, check out [mobaxterm](https://mobaxterm.mobatek.net) or [PuTTY](http://www.putty.org). 
 
+
+#### ChromeOS
+We recommend that you install a Linux distribution to run alongside ChromeOS. See instructions [here](https://www.howtogeek.com/162120/how-to-install-ubuntu-linux-on-your-chromebook-with-crouton/).  
+
 ### FTP clients make life easier
 FTP (file transfer protocol) clients are GUI applications that make it easy to transfer files between two remote computers (e.g. from your system to the biocluster and vice versa)
 
 [Cyberduck](https://cyberduck.io/?l=en) and [FileZilla](https://filezilla-project.org) are good options for MacOS and Windows.  
 
 ### You'll need a biocluster account 
-You'll need to contact the [biocluster administrators](mailto:support@biocluster.ucr.edu) to request an account. Be sure to CC Dan on the email. 
+Ask Dan to create an account for you. 
 
 ### Okay how do I use all this stuff? 
 
@@ -33,12 +37,4 @@ Folks in the lab have also had success using [Practical Computing for Biologists
 Vince Buffalo's [Bioinformatics Data Skills](http://vincebuffalo.org/book/) is probably the best book for learning how to do bioinformatics, but assumes that you're already comfortable using the command line.  
 
 Shawn O'Neil's [A Primer for Computational Biology](http://library.open.oregonstate.edu/computationalbiology/) is free and teaches the Unix command line, Python, and R. 
-
- 
-
-
-
-
-
-
 
