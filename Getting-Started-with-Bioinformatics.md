@@ -24,6 +24,19 @@ FTP (file transfer protocol) clients are GUI applications that make it easy to t
 
 [Cyberduck](https://cyberduck.io/?l=en) and [FileZilla](https://filezilla-project.org) are good options for MacOS and Windows.  
 
+**Connecting Cyberduck to HPCC in MacOS**
+1. For each of the settings... (see picture below)
+    - change dropdown to "SFTP SSH File Transfer Protocol"
+    - Server: "biocluster.ucr.edu"
+    - Username: biocluster username
+    - Password: biocluster password
+    -SSH Private Key: "none"
+
+<img src ="https://github.com/cjfiscus/klwiki/blob/master/cyberducksetup.png" height="346" width="399">
+
+2. Click "Connect" and "Allow" on warning about unknown fingerprint. 
+3. To avoid setting up again, click the clock icon <img src ="https://github.com/cjfiscus/klwiki/blob/master/cyberduckclock.png" height="18" width="24"> at the top left corner to login into cluster using previous history. 
+
 ### You'll need a biocluster account 
 Ask Dan to create an account for you. 
 
