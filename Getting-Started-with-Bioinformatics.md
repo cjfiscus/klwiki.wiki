@@ -25,7 +25,7 @@ FTP (file transfer protocol) clients are GUI applications that make it easy to t
 [Cyberduck](https://cyberduck.io/?l=en) and [FileZilla](https://filezilla-project.org) are good options for MacOS and Windows.  
 
 **Connecting Cyberduck to HPCC in MacOS**
-1. For each of the settings... (see picture below)
+1. Open Cyberduck. For each of the settings... (see picture below)
     - change dropdown to "SFTP SSH File Transfer Protocol"
     - Server: "biocluster.ucr.edu"
     - Username: biocluster username
