@@ -16,6 +16,6 @@ Additionally, Hadley Wickham's (father of [ggplot2](http://ggplot2.org/) and the
 
 [Advanced R](http://adv-r.had.co.nz/) 
 
-
-
+To see what R is useful for as well as gain some practical experience with R, look at a page created by a UCR Professor for a Data Analysis Class. All the pages and homework are useful, but start by looking through Intro to R and doing the homework assignment.  
+[UCR BioInfo Class Page](http://girke.bioinformatics.ucr.edu/GEN242/mydoc_tutorial_02.html)  
 
