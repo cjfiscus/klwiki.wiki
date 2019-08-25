@@ -4,7 +4,7 @@ Open a terminal application.
 
 Enter the following command, replacing your UCR NetID for NETID 
 ```bash
-ssh -XY NETID@biocluster.ucr.edu  
+ssh -XY NETID@cluster.hpcc.ucr.edu  
 ```
 Note: the -XY flag is not required to login. It enables X11 forwarding (required for generating X11 windows in your session, useful for R graphics visualization).
 
