@@ -30,7 +30,7 @@ Add the following to this file and save (Ctrl-O, ENTER, Ctrl-X):
 
 ```bash
 ## biocluster login  
-alias biocluster='ssh -XY -o ServerAliveInterval=30 NETID@biocluster.ucr.edu'
+alias biocluster='ssh -XY -o ServerAliveInterval=30 NETID@cluster.hpcc.ucr.edu'
 ```
 
 The `-o ServerAliveInterval=30` sends a signal to biocluster to keep your session alive for at least 30 minutes. This reduces the tendency of the server to kick you off when you're idle. 
