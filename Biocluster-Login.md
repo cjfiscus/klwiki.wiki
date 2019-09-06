@@ -58,11 +58,11 @@ ssh-add -K ~/.ssh/id_rsa
 
 Copy public key from your computer to biocluster
 ```bash
- scp ~/.ssh/id_rsa.pub NETID@biocluster.ucr.edu:.ssh/id_rsa.pub
+ scp ~/.ssh/id_rsa.pub NETID@cluster.hpcc.ucr.edu:.ssh/id_rsa.pub
 ```
 Login to biocluster
 ```bash
-ssh NETID@biocluster.ucr.edu
+ssh NETID@cluster.hpcc.ucr.edu
 ```
 Add your public key to the list of authorized keys and give the proper permissions
 
