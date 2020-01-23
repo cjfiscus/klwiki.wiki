@@ -1,3 +1,3 @@
-# Koenig Lab Wiki
-[Home](https://github.com/cjfiscus/klwiki/wiki)
+Koenig Lab Wiki
+* [Home](https://github.com/cjfiscus/klwiki/wiki)
 
