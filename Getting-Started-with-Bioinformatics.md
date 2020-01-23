@@ -28,9 +28,9 @@ Alternatively we recommend the Secure Shell app/extension.(can we link this?)
 The local shell is not available on iOS. However, one can connect to biocluster via SSH and work there. [termius](https://termius.com/) is a nice SSH client for iOS. It offers SFTP for Pro users, which integrates nicely with the Files app in iPadOS. Students get termius Pro free with the [GitHub Student Developer Pack](https://education.github.com/students).
 
 ### Text Editors are nice
-[Vim is the king of all text editors and is vastly superior to emacs.](https://en.wikipedia.org/wiki/Editor_war) However, vim (the super cool kids these days are using Neovim which is like 21st century vim) has a notoriously steep learning curve. I mean, [trying to figure out how to exit vim has become a meme](https://stackoverflow.blog/2017/05/23/stack-overflow-helping-one-million-developers-exit-vim/). But, some would argue that the effort to learn the editor is worth it.   
+[Vim is the king of all text editors and is vastly superior to emacs.](https://en.wikipedia.org/wiki/Editor_war) However, vim (the super cool kids these days are using Neovim which is like 21st century vim) has a notoriously steep learning curve. I mean, so steep that [trying to figure out how to exit vim has become a meme](https://stackoverflow.blog/2017/05/23/stack-overflow-helping-one-million-developers-exit-vim/). But, some would argue that the effort to learn the editor is worth it.   
 
-[Atom](https://atom.io/) is a cool text editor developed by the github folks. It is cross platform, apparently very customizable, and strongly recommended by folks in the lab.  
+[Atom](https://atom.io/) is a cool text editor developed by the team behind github. It is cross platform, apparently very customizable, and strongly recommended by folks in the lab.  
 
 [BBEdit](https://www.barebones.com/products/bbedit/TimeToSwitch.html?gclid=EAIaIQobChMI8-3_r4CZ5wIVl6DsCh2ejwKnEAAYASAAEgKt1_D_BwE) is also used by folks in the lab and replaces TextWrangler (the text editor recommended in Practical Computing for Biologists). 
 
