@@ -17,7 +17,7 @@ To find something specific:
 module avail samtools
 ```
 
-If the software you would like to run is not installed on the cluster, you can request that it be installed by emailing [the amazing biocluster admins](mailto: support@biocluster.ucr.edu). Usually the requested software is installed within 72 hours.  
+If the software you would like to run is not installed on the cluster, you can request that it be installed by emailing [the amazing biocluster admins](mailto:support@hpcc.ucr.edu). Usually the requested software is installed within 72 hours.  
 
 To use installed software, you must first load the proper module:
 ```bash
@@ -105,18 +105,16 @@ squeue -u <netid>
 This can be done from the command line-  
 Copy to the cluster
 ```bash
-rsync -av --progress LOCAL_FOLDER/ NETID@biocluster.ucr.edu:BIOCLUSTER_FOLDER/
+rsync -av --progress LOCAL_FOLDER/ NETID@cluster.hpcc.ucr.edu:BIOCLUSTER_FOLDER/
 ```
 Copy from the cluster
 ```
-rsync -av --progress NETID@biocluster.ucr.edu:BIOCLUSTER_FOLDER/ LOCAL_FOLDER/
+rsync -av --progress NETID@cluster.hpcc.ucr.edu:BIOCLUSTER_FOLDER/ LOCAL_FOLDER/
 ```
 Most folks prefer to use a FTP client such as [Cyberduck](https://cyberduck.io/?l=en) or [FileZilla](https://filezilla-project.org) to transfer files to and from the cluster. 
 
 ## Checking your account usage
-[Login to Biocluster dashboard](https://dashboard.bioinfo.ucr.edu/)
+[Login to Biocluster dashboard](dashboard.hpcc.ucr.edu)
 
 ## Working in RStudio
-[Follow this link & login](https://rstudio.bioinfo.ucr.edu/auth-sign-in)
-
-
+[Follow this link & login](https://rstudio.hpcc.ucr.edu/)
