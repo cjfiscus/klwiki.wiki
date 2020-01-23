@@ -22,7 +22,20 @@ If you only need access to biocluster and have **NO** plans to run scripts local
 We recommend that you install a Linux distribution to run alongside ChromeOS. See instructions [here](https://www.howtogeek.com/162120/how-to-install-ubuntu-linux-on-your-chromebook-with-crouton/).  
 
 
-Alternatively we recommend the Secure Shell app/extension.  
+Alternatively we recommend the Secure Shell app/extension.(can we link this?)  
+
+#### iOS
+The local shell is not available on iOS. However, one can connect to biocluster via SSH and work there. [termius](https://termius.com/) is a nice SSH client for iOS. It offers SFTP for Pro users, which integrates nicely with the Files app in iPadOS. Students get termius Pro free with the [GitHub Student Developer Pack](https://education.github.com/students).
+
+### Text Editors are nice
+[Vim is the king of all text editors and is vastly superior to emacs.](https://en.wikipedia.org/wiki/Editor_war) However, vim (the super cool kids these days are using Neovim which is like 21st century vim) has a notoriously steep learning curve. I mean, [trying to figure out how to exit vim has become a meme](https://stackoverflow.blog/2017/05/23/stack-overflow-helping-one-million-developers-exit-vim/). But, some would argue that the effort to learn the editor is worth it.   
+
+[Atom](https://atom.io/) is a cool text editor developed by the github folks. It is cross platform, apparently very customizable, and strongly recommended by folks in the lab.  
+
+[BBEdit](https://www.barebones.com/products/bbedit/TimeToSwitch.html?gclid=EAIaIQobChMI8-3_r4CZ5wIVl6DsCh2ejwKnEAAYASAAEgKt1_D_BwE) is also used by folks in the lab and replaces TextWrangler (the text editor recommended in Practical Computing for Biologists). 
+
+[Kodex](https://kodex.app/) is a very capable text editor for iOS. 
+
 
 ### FTP clients make life easier
 FTP (file transfer protocol) clients are GUI applications that make it easy to transfer files between two remote computers (e.g. from your system to the biocluster and vice versa). They are incredibly helpful to move small files between your local machine and the server without having to use the terminal. However, when copying *many* files or *large* files, the terminal is supreme. 
@@ -32,17 +45,20 @@ FTP (file transfer protocol) clients are GUI applications that make it easy to t
 **Connecting Cyberduck to HPCC in MacOS**
 1. Open Cyberduck. For each of the settings... (see picture below)
     - change dropdown to "SFTP SSH File Transfer Protocol"
-    - Server: "biocluster.ucr.edu"
-    - Username: biocluster username
-    - Password: biocluster password
+    - Server: "cluster.hpcc.ucr.edu"
+    - Username: hpcc username
+    - Password: hpcc password
     -SSH Private Key: "none"
 
 <img src ="https://github.com/cjfiscus/klwiki/blob/master/cyberducksetup.png" height="346" width="399">
 
 2. Click "Connect" and "Allow" on warning about unknown fingerprint. 
-3. To avoid setting up again, click the clock icon <img src ="https://github.com/cjfiscus/klwiki/blob/master/cyberduckclock.png" height="18" width="24"> at the top left corner to login into cluster using previous history. 
+3. To avoid setting up again, click the clock icon <img src ="https://github.com/cjfiscus/klwiki/blob/master/cyberduckclock.png" height="18" width="24"> at the top left corner to login into cluster using previous history.  
 
-### You'll need a biocluster account 
+#### Mobile
+termius has SFTP for pro users. [Readdle Documents](https://readdle.com/documents) has SFTP capability and is free.   
+
+### You'll need a biocluster (hpcc) account 
 Ask Dan over to create an account for you. 
 
 ### Okay how do I use all this stuff? 
