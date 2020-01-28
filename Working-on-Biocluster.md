@@ -118,3 +118,7 @@ Most folks prefer to use a FTP client such as [Cyberduck](https://cyberduck.io/?
 
 ## Working in RStudio
 [Follow this link & login](https://rstudio.hpcc.ucr.edu/)
+
+## Submitting an R Array Job
+Add this line to your R script so you can use the array ID as a variable.
+`task_id <- as.numeric(Sys.getenv("SLURM_ARRAY_TASK_ID"))`
