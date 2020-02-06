@@ -22,7 +22,8 @@ If you only need access to biocluster and have **NO** plans to run scripts local
 We recommend that you install a Linux distribution to run alongside ChromeOS. See instructions [here](https://www.howtogeek.com/162120/how-to-install-ubuntu-linux-on-your-chromebook-with-crouton/).  
 
 
-Alternatively we recommend the Secure Shell app/extension.(can we link this?)  
+Alternatively we recommend the Secure Shell app/extension.  
+You can add the extension to your chrome browser [here](https://chrome.google.com/webstore/detail/secure-shell-extension/iodihamcpbpeioajjeobimgagajmlibd?hl=en).
 
 #### iOS
 The local shell is not available on iOS. However, one can connect to biocluster via SSH and work there. [termius](https://termius.com/) is a nice SSH client for iOS. It offers SFTP for Pro users, which integrates nicely with the Files app in iPadOS. Students get termius Pro free with the [GitHub Student Developer Pack](https://education.github.com/students).
