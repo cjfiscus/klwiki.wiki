@@ -15,7 +15,7 @@ Probably the easiest way to get a fully-fledged terminal on Windows is to instal
 ##### Other options:
 [Cygwin](https://www.cygwin.com) or [cmder](http://cmder.net) are probably the best terminal emulators for Windows. Windows 10 also has a bash shell installed that can be [enabled](https://www.laptopmag.com/articles/use-bash-shell-windows-10). 
 
-If you only need access to biocluster and have **NO** plans to run scripts locally, check out [mobaxterm](https://mobaxterm.mobatek.net) or [PuTTY](http://www.putty.org). 
+If you only need access to biocluster and have **no** plans to run scripts locally, check out [mobaxterm](https://mobaxterm.mobatek.net) or [PuTTY](http://www.putty.org). 
 
 
 #### ChromeOS
