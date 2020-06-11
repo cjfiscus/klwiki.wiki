@@ -18,6 +18,7 @@
 * [VarDict](https://github.com/cjfiscus/klwiki/wiki/Installing-VarDict-on-biocluster)
 * [BayeScan](https://github.com/cjfiscus/klwiki/wiki/Installing-and-running-BayeScan)
 * [Picard](https://github.com/cjfiscus/klwiki/wiki/Download-New-Version-of-Picard-to-Cluster)
+* [BUSCO](https://github.com/cjfiscus/klwiki/wiki/BUSCO)
 
 **Analysis Examples**
 * [SNP calling with Stacks](https://github.com/cjfiscus/klwiki/wiki/Stacks-for-SNP-calling)
