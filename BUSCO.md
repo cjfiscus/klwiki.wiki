@@ -9,7 +9,10 @@ git clone https://gitlab.com/ezlab/busco.git
 cd busco
 python3 setup.py install --user
 ```
-Then need to add the ```bash busco/bin ``` directory to your PATH.   
+Then need to add the 
+```bash 
+busco/bin 
+``` directory to your PATH.   
 
 Also, need to set up busco config file
 ```bash
