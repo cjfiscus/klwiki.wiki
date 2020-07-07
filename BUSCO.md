@@ -17,8 +17,9 @@ directory to your PATH.
 
 Also, need to set up busco config file
 ```bash
-# go back to the busco dir, load augustus
+# go back to the busco dir, load augustus and blast
 module load augustus
+module load ncbi-blast/2.2.31+
 ./scripts/busco_configurator.py config/config.ini config/myconfig.ini
 ```
 Finally, set up augustus config file
@@ -49,9 +50,11 @@ Example script:
 #SBATCH -p koeniglab
 
 # software
+module load ncbi-blast/2.2.31+
 module unload miniconda2
 module load anaconda3
 source activate PyEnv3
+
 
 # busco 4.0.6
 module load augustus/3.3
