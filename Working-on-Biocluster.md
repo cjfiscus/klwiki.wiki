@@ -101,6 +101,11 @@ sacct -j <jobid> --format=JobID,JobName,MaxRSS,Elapsed
 squeue -u <netid> 
 ``` 
 
+## Cancelling jobs
+```bash
+scancel -j <jobid>
+```
+
 ## Copying files to/ from biocluster
 This can be done from the command line-  
 Copy to the cluster
@@ -119,6 +124,38 @@ Most folks prefer to use a FTP client such as [Cyberduck](https://cyberduck.io/?
 ## Working in RStudio
 [Follow this link & login](https://rstudio.hpcc.ucr.edu/)
 
-## Submitting an R Array Job
+
+## Array Jobs
+Slurm jobs can be split into arrays, which is convenient for reusing code or computing using parallelization. When a slurm script with an array is specified, the scheduled will launch a separate instance of the script for each array. Each array runs with the same amount of resources designated in the header (i.e. not all arrays collectively must complete in the allotted time, the time is for *each* task). The array value is assigned to the variable $SLURM_ARRAY_TASK_ID which can then be used in your script. 
+
+### Submitting an array job
+To submit an array job, you need to add the following to your slurm header (see example above):
+```bash
+# e.g. array from 1-10
+--array=1-10
+```
+
+Array ids do not need to be consecutive. 
+```bash
+--array=1,3,5,6-10
+```
+
+
+### Using array variables in Rscripts
 Add this line to your R script so you can use the array ID as a variable.
+```bash
 `task_id <- as.numeric(Sys.getenv("SLURM_ARRAY_TASK_ID"))`
+```
+
+### Cancelling array jobs
+An entire array job can be cancelled like any other slurm job (see above).  
+
+Additionally specific arrays can be cancelled:
+```bash
+scancel <jobid>_<taskid>
+```
+
+Or you can cancel all arrays that are not currently running but leave the jobs that have been allocated resources running.  
+``` bash
+scancel --state=PENDING <jobid>
+```
