@@ -21,7 +21,7 @@
 * [BUSCO](https://github.com/cjfiscus/klwiki/wiki/BUSCO)
 
 **Analysis Examples**
-* [Variant Calling with GATK](https://github.com/cjfiscus/klwiki/wik/GATK)
+* [Variant Calling with GATK](https://github.com/cjfiscus/klwiki/wiki/GATK)
 * [SNP calling with Stacks](https://github.com/cjfiscus/klwiki/wiki/Stacks-for-SNP-calling)
 * [Building phylogenetic trees](https://github.com/cjfiscus/klwiki/wiki/Building-phylogenetic-trees)
 
