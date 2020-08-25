@@ -6,7 +6,7 @@ The Genome Analysis Toolkit (GATK) is the industry standard (as of mid 2020) var
 Note that GATK is under active development and options for any tool may change at any time for apparently no reason. The following workflow is dependent on GATK v. 4.1.8.1. When starting any new project that will use GATK, one should follow [GATK's best practices](https://gatk.broadinstitute.org/hc/en-us). 
 
 ## Mapping
-Current GATK recommendation is to use bwa-mem to map sequencing reads to genome. Prior to mapping, genome should indexed with bwa index. Read groups must be included in the .sam file and are easier to add with bwa during the mapping step instead of post-hoc. bwa-mem produces .sam output, which needs to be converted into a sorted .bam using samtools. Sample code:
+Current GATK recommendation is to use bwa-mem to map sequencing reads to genome. Prior to mapping, the genome should be indexed with bwa index. Read groups must be included in the .sam file and are easier to add with bwa during the mapping step than post-hoc. bwa mem produces .sam output, which needs to be converted into a sorted .bam using samtools. Sample code:
 
 ```bash
 # load modules
@@ -33,7 +33,7 @@ samtools view -b "$NAME".sam | samtools sort -T temp - -o "$NAME".bam
 ```
 
 ## Mark Duplicates
-The next step is to mark sequencing duplicates with picard. Picard used to be a standalone tool but is now part of GATK. Prior to duplicate marking, genome must be also indexed by picard. 
+The next step is to mark sequencing duplicates with picard. Picard used to be a standalone tool but is now part of GATK. Prior to duplicate marking, the genome must also be indexed by picard. 
 
 ```bash
 # load module
@@ -58,7 +58,7 @@ gatk --java-options "-Xmx32G" MarkDuplicatesSpark \
 ```
 
 ## Produce GVCFS with HaplotypeCaller
-Using the GATK HaplotypeCaller pipeline, we next produce GVCFs for each sample. GVCFs are similar to VCFs but contain rough calls for each individual sample. The following steps can be parallelized by regions of the genome for speed. Note, if one has multiple sequencing runs for a single sample, should merge and sort BAMs and run through HaplotypeCaller once. This saves trouble down the road. 
+Next, using the GATK HaplotypeCaller pipeline, we produce GVCFs for each sample. GVCFs are similar to VCFs but contain rough calls for each individual sample. The following steps can be parallelized by genome regions for speed. Note, if one has multiple sequencing runs for a single sample, these runs should be merged and sorted as BAMs before running through HaplotypeCaller. This saves a lot of trouble and repetition down the road. 
 
 ```bash
 # load module
@@ -78,7 +78,7 @@ gatk --java-options "-Xmx32g" HaplotypeCaller  \
 ```
 
 ## Joint Genotyping
-Once you have GVCFs for each individual sample, the next step is to consolidate GVCFS and then perform joint genotyping to produce VCF files. For this step in particular, it's essential to parallelize by chromosome/scaffold since you must define a sequence in the genome as target with -L.  
+Once you have GVCFs for each individual sample, the next step is to consolidate GVCFs and perform joint genotyping to produce VCF files. For this step in particular, it's essential to parallelize by chromosome/scaffold since you must define a target genome sequence with the -L argument.  
 
 The easiest way to tell GenomicsDBImport which samples need to be merged is by using a sample map file. The format of the file is as follows:
 
@@ -86,7 +86,7 @@ The easiest way to tell GenomicsDBImport which samples need to be merged is by u
 sample1\tsample1.g.vcf.gz
 sample2\tsample2.g.vcf.gz
 ```
-Note: by using the sample map file, GATK ignores the sample names in the GVCF headers and instead using the sample names provided in the first column of the sample map file. This is useful for renaming samples but must be checked before proceeding since one could mix up sample names at this point! 
+Note: by using the sample map file, GATK ignores the sample names in the GVCF headers and instead using the sample names provided in the first column of the sample map file. This is useful for renaming samples but must be checked before proceeding since one could mix up sample names at this point!! 
 
 ```bash
 # load module
@@ -117,7 +117,7 @@ gatk --java-options "-Xmx16g" GenotypeGVCFs \
 ```
 
 ## Concat VCFS
-In the previous step we produced individual .vcf.gz files for each chromosome, with each file named numerically by chr number. We need to merge these files into the final raw vcf. We can accomplish this with bcftools. Need to produce a file that contains the target vcfs for merge. Example file (file_lst.txt):
+In the previous step we produced individual .vcf.gz files for each chromosome, with each file named numerically by chr[omosome] number. Now we need to merge these chromosome-vcf files into the final raw vcf. We can accomplish this with bcftools. You will need to produce a file containing the target vcfs to merge. Example file (file_lst.txt):
 
 ```bash
 ../../results/1.vcf.gz
@@ -135,4 +135,4 @@ bcftools concat --threads 3 -f file_lst.txt -o raw.vcf
 ```
 
 ## Filtering
-Once you have raw vcf, it's time to proceed to filtering. Filtering is more of an art than a science and filtering parameters should be chosen specifically for the dataset you are working on. In general, it's good to filter out low quality genotypes, individuals with a large proportion of missing data, and genotypes with very little read support. 
+Once you have your raw vcf, you can proceed to filtering. Filtering is more of an art than a science and filtering parameters should be chosen specifically for the dataset you are working on. In general, it's good to filter out low quality genotypes, individuals with a large proportion of missing data, and genotypes with very little read support. 
