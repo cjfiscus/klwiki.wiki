@@ -86,3 +86,29 @@ export TOIL_SLURM_ARGS="-p koeniglab"
 
 cactus --batchSystem Slurm ./cactus /rhome/cfisc004/software/cactus-bin-v1.2.3/examples/evolverMammals.txt /rhome/cfisc004/software/cactus-bin-v1.2.3/examples/evolverMammals.hal --root mr
 ```
+
+Note: running cactus as described above could overwhelm the cluster. As an alternate, use the following code. You will need to add the environment setup commands to your .profile to load the conda environment by default otherwise you will get ```_toil_worker:command not found``` error. 
+```bash
+#!/bin/bash -l
+
+#SBATCH --nodes=1
+#SBATCH --ntasks=4
+#SBATCH --mem=64G
+#SBATCH --output=%j.stdout
+#SBATCH --error=%j.stderr
+#SBATCH --mail-type=ALL
+#SBATCH --job-name="test_c"
+#SBATCH -p koeniglab
+
+module unload python perl
+module unload miniconda2
+module load miniconda3
+conda activate cactus
+
+export TOIL_SLURM_ARGS="-p koeniglab"
+cactus-prepare-toil ./cactus \
+        /rhome/cfisc004/software/cactus-bin-v1.2.3/examples/evolverMammals.txt \
+        --binariesMode local
+        --batchSystem Slurm --realTimeLogging --outHal /rhome/cfisc004/software/cactus-bin-v1.2.3/examples/evolverMammals.hal \
+        --defaultDisk 20G --defaultMemory 12G --defaultCores 4
+```
