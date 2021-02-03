@@ -24,6 +24,7 @@
 **Analysis Examples**
 * [Variant Calling with GATK](https://github.com/cjfiscus/klwiki/wiki/GATK)
 * [SNP calling with Stacks](https://github.com/cjfiscus/klwiki/wiki/Stacks-for-SNP-calling)
+* [Variant annotation with SnpEff](https://github.com/cjfiscus/klwiki/wiki/SnpEff)
 * [Building phylogenetic trees](https://github.com/cjfiscus/klwiki/wiki/Building-phylogenetic-trees)
 
 **Misc**
