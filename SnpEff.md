@@ -1,5 +1,4 @@
 # Variant Annotation with SnpEff
-*updated 2021-02-03*
 
 SnpEff is software that allows you to annotate variant calls (.vcf) with their predicted effect based on a genome annotation.  
 
@@ -8,14 +7,14 @@ These steps correspond to annotating calls for an unpublished genome.
 SnpEff is already installed on biocluster, but it's difficult to find the jar file so it's probably easier to just install it on your own. 
 
 ## download SnpEff
-Download SnpEff from [here](https://pcingola.github.io/SnpEff/download/). Unzip the folder and add /snpEff/exec to your PATH.
+Download SnpEff from [here](https://pcingola.github.io/SnpEff/download/) to your folder of choice. Unzip the folder and add /snpEff/exec to your PATH.
 
 ## Add genome to config file
-First you need to add information about your genome to config file so SnpEff will recognize it. Example given below for **Capsella bursa-pastoris**. 
+First you need to add information about your genome to config file so SnpEff will recognize it. Example given below for *Capsella bursa-pastoris*. 
 
 Add the following line to file called snpEff.config in the folder containing SnpEff.
 ```bash
-# cbp
+# add the following at the end of the snpEff.config file
 Cbp2-2.genome : Capsella bursa-pastoris, genome assembly
 ```
 
@@ -48,7 +47,7 @@ snpeff build -gff3 -v Cbp2-2
 ``` 
 
 ## annotate variants
-Using the database you just built, you can now annotate variants
+Using the database you just built, you can now annotate variants in vcfs.
 
 ```bash
 # set variables
