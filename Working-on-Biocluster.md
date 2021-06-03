@@ -7,6 +7,36 @@ This page is intended as a quick reference to help you get up and running ASAP o
 
 [Running Java programs](Java-on-biocluster)
 
+## Data Storage
+There are two primary places where data is stored on the cluster: 1) your home folder 2) bigdata. Everyone's home folder is limited to 20GB and is a good place to store small files such as custom software installs. Your bigdata folder is limited to the amount of space that the lab has reserved on the filesystem and is where you should store the majority of your data. There is also the shared folder where data is shared between users of the lab. 
+
+The location of these places is as follows:
+```
+# home folder
+/rhome/<netid>
+
+# bigdata (also aliased by default in home folder)
+/rhome/<netid>/bigdata
+
+# shared folder (also aliased by default in home folder)
+/rhome/<netid>/shared
+```
+
+### Temp folders
+In addition to storing temp files in running directories on bigdata, there are three paths where temp files can be stored for running jobs:
+1. /tmp
+This is the default temp file location for Linux systems, but is not recommended for use on the cluster system. 
+2. /scratch
+This is SSD storage and is quite fast. 
+3. /dev/shm
+This is RAM storage and is the fastest, but must be considered when determining how much memory to use for a job. 
+
+To be considerate to others on the system, it is important that you delete your temp files after running each job. To circumvent this issue, it is recommended to use the following directory for storage of temporary files: 
+```bash
+/scratch/$USER/$SLURM_JOB_ID
+```
+This folder is automatically created when each job starts and automatically deleted when each job completes. 
+
 ## Working with Modules
 For convenience, software is installed on the cluster as modules. To see a list of **all** the software currently installed on the cluster: 
 ```bash
@@ -159,3 +189,6 @@ Or you can cancel all arrays that are not currently running but leave the jobs t
 ``` bash
 scancel --state=PENDING <jobid>
 ```
+
+## Temp files
+
