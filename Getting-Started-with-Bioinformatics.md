@@ -10,17 +10,17 @@ Linux and MacOS both have built-in Unix terminals that are sufficient for bioinf
 Some folks prefer to use [iTerm](https://www.iterm2.com) on MacOS for its expanded features (e.g. imgcat) compared to the default Terminal. 
 
 #### Windows:  
-## Git Bash  
+##### Git Bash  
 Probably the easiest to install and run quickly, you can download [Git for Windows] (https://gitforwindows.org/), [Git Desktop] (https://desktop.github.com/), and the associated text editor (more details below) [Atom] (https://atom.io/).  
 Git software is well documented, comes with an easy to use GUI, and is always being improved and built upon. Plus, many Windows users in the lab use this setup and will be able to help.  
 
-## Ubuntu  
+##### Ubuntu  
 One way to get a fully-fledged terminal on Windows is to install Ubuntu. However, this method involves installing a parallel operating system on your computer, so explore other options first. [Instructions here](https://tutorials.ubuntu.com/tutorial/tutorial-ubuntu-on-windows#0), more info on [Dave Tang's blog](https://davetang.org/muse/2019/04/09/setting-up-windows-for-bioinformatics-in-2019/). 
 
-## Cygwin and Cmder  
+##### Cygwin and Cmder  
 [Cygwin](https://www.cygwin.com) or [cmder](http://cmder.net) are probably the best terminal emulators for Windows. Windows 10 also has a bash shell installed that can be [enabled](https://www.laptopmag.com/articles/use-bash-shell-windows-10). 
 
-## Mobaxterm and PuTTY  
+##### Mobaxterm and PuTTY  
 If you only need access to biocluster and have **no** plans to run scripts locally, check out [mobaxterm](https://mobaxterm.mobatek.net) or [PuTTY](http://www.putty.org). 
 
 
