@@ -10,16 +10,23 @@ Linux and MacOS both have built-in Unix terminals that are sufficient for bioinf
 Some folks prefer to use [iTerm](https://www.iterm2.com) on MacOS for its expanded features (e.g. imgcat) compared to the default Terminal. 
 
 #### Windows:  
-Probably the easiest way to get a fully-fledged terminal on Windows is to install Ubuntu. [Instructions here](https://tutorials.ubuntu.com/tutorial/tutorial-ubuntu-on-windows#0), more info on [Dave Tang's blog](https://davetang.org/muse/2019/04/09/setting-up-windows-for-bioinformatics-in-2019/). 
+## Git Bash  
+Probably the easiest to install and run quickly, you can download [Git for Windows] (https://gitforwindows.org/), [Git Desktop] (https://desktop.github.com/), and the associated text editor (more details below) [Atom] (https://atom.io/).  
+Git software is well documented, comes with an easy to use GUI, and is always being improved and built upon. Plus, many Windows users in the lab use this setup and will be able to help.  
 
-##### Other options:
+## Ubuntu  
+One way to get a fully-fledged terminal on Windows is to install Ubuntu. However, this method involves installing a parallel operating system on your computer, so explore other options first. [Instructions here](https://tutorials.ubuntu.com/tutorial/tutorial-ubuntu-on-windows#0), more info on [Dave Tang's blog](https://davetang.org/muse/2019/04/09/setting-up-windows-for-bioinformatics-in-2019/). 
+
+## Cygwin and Cmder  
 [Cygwin](https://www.cygwin.com) or [cmder](http://cmder.net) are probably the best terminal emulators for Windows. Windows 10 also has a bash shell installed that can be [enabled](https://www.laptopmag.com/articles/use-bash-shell-windows-10). 
 
+## Mobaxterm and PuTTY  
 If you only need access to biocluster and have **no** plans to run scripts locally, check out [mobaxterm](https://mobaxterm.mobatek.net) or [PuTTY](http://www.putty.org). 
 
 
 #### ChromeOS
 We recommend that you install a Linux distribution to run alongside ChromeOS. See instructions [here](https://www.howtogeek.com/162120/how-to-install-ubuntu-linux-on-your-chromebook-with-crouton/).  
+However, many Chromebooks cannot run a Linux distribution for a variety of reasons. If this is the case, use the Secure Shell browser extension presented below.  
 
 
 Alternatively we recommend the Secure Shell app/extension.  
@@ -31,7 +38,7 @@ The local shell is not available on iOS. However, one can connect to biocluster 
 ### Text Editors are nice
 [Vim is the king of all text editors and is vastly superior to emacs.](https://en.wikipedia.org/wiki/Editor_war) However, vim (the super cool kids these days are using Neovim which is like 21st century vim) has a notoriously steep learning curve. I mean, so steep that [trying to figure out how to exit vim has become a meme](https://stackoverflow.blog/2017/05/23/stack-overflow-helping-one-million-developers-exit-vim/). But, some would argue that the effort to learn the editor is worth it.   
 
-[Atom](https://atom.io/) is a cool text editor developed by the team behind github, hence its easy GUI for tracking script changes to your github. It is cross platform, apparently very customizable, and strongly recommended by folks in the lab.  
+[Atom](https://atom.io/) is a cool text editor developed by the team behind github, hence its easy GUI for tracking script changes to your github. It is cross platform, very customizable, and strongly recommended by folks in the lab.  
 
 [BBEdit](https://www.barebones.com/products/bbedit/TimeToSwitch.html?gclid=EAIaIQobChMI8-3_r4CZ5wIVl6DsCh2ejwKnEAAYASAAEgKt1_D_BwE) is also used by folks in the lab and replaces TextWrangler (the text editor recommended in Practical Computing for Biologists). 
 
