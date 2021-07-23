@@ -11,7 +11,7 @@ Some folks prefer to use [iTerm](https://www.iterm2.com) on MacOS for its expand
 
 #### Windows:  
 ##### Git Bash  
-Probably the easiest to install and run quickly, you can download [Git for Windows] (https://gitforwindows.org/), [Git Desktop] (https://desktop.github.com/), and the associated text editor (more details below) [Atom] (https://atom.io/).  
+Probably the easiest to install and run quickly, you can download [Git for Windows](https://gitforwindows.org/), [Git Desktop](https://desktop.github.com/), and the associated text editor [Atom](https://atom.io/), more details on Atom below.  
 Git software is well documented, comes with an easy to use GUI, and is always being improved and built upon. Plus, many Windows users in the lab use this setup and will be able to help.  
 
 ##### Ubuntu  
